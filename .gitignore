@@ -1,0 +1,22 @@
+# Books, audiobooks and everything derived from them stay on your own computer
+/data/
+*.pdf
+*.epub
+*.m4b
+*.m4a
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.opus
+*.aac
+*.db
+*.db-wal
+*.db-shm
+
+node_modules/
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+*.log
