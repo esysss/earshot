@@ -150,3 +150,11 @@ cd backend
 ```
 
 The built interface is in `frontend/dist`, so Node.js is needed only to change it (`cd frontend && npm ci && npm run build`). Settings that can be changed through the environment are in `.env.example`.
+
+## Licence
+
+Copyright (C) 2026 [esysss](https://github.com/esysss)
+
+Earshot is free software under the [GNU Affero General Public License, version 3](LICENSE) (AGPL-3.0-only). You may use, study, change and share it. If you distribute a changed version, or let others use one over a network, you must offer them its source code under the same licence. It comes without any warranty.
+
+The fonts and libraries included in the built interface keep their own licences, listed in [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt). The licence covers Earshot only. It gives no rights to any book or audiobook you use with it.
